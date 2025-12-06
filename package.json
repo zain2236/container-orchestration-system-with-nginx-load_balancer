@@ -1,0 +1,27 @@
+{
+  "name": "mini-k8s-simulator",
+  "version": "1.0.0",
+  "description": "A simple, beginner-friendly Kubernetes-like orchestrator",
+  "main": "orchestrator.js",
+  "scripts": {
+    "start": "node orchestrator.js",
+    "app": "node app.js",
+    "check-docker": "node check-docker.js",
+    "list-ports": "node list-ports.js",
+    "start-nginx": "./start_nginx.sh"
+  },
+  "keywords": [
+    "kubernetes",
+    "docker",
+    "orchestrator",
+    "load-balancer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "dockerode": "^4.0.0",
+    "axios": "^1.6.2"
+  }
+}
+
